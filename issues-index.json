@@ -1,0 +1,16 @@
+[
+    {
+          "issue": 1,
+          "code": "01",
+          "date": "2026-12-11",
+          "title": "Apex Auditor v4.0 — 全行业 AI Agent 独立红队自动验收与自进化门禁",
+          "repo": "https://github.com/zejazefugob456-ctrl/apex-auditor"
+    },
+    {
+          "issue": 2,
+          "code": "02",
+          "date": "2026-12-12",
+          "title": "Prompt Shield Guard — 零依赖 0.01ms AI Agent 提示词注入与密钥防泄露双向防火墙",
+          "repo": "https://github.com/zejazefugob456-ctrl/prompt-shield-guard"
+    }
+]
