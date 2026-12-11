@@ -1,0 +1,12 @@
+{
+  "apex-post-work-audit": {
+    "enabled": true,
+    "Stop": [
+      {
+        "type": "command",
+        "command": "powershell -NoProfile -ExecutionPolicy Bypass -File ./scripts/stop-review-gate.ps1",
+        "timeout": 15
+      }
+    ]
+  }
+}

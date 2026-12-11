@@ -1,0 +1,5 @@
+.apex_auditor_loop_*.json
+apex_auditor_debug_*.log
+.DS_Store
+Thumbs.db
+*.tmp

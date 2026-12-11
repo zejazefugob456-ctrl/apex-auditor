@@ -1,0 +1,12 @@
+{
+  "name": "apex-auditor",
+  "displayName": "Apex Auditor v4.0 (全行业 + 运行时动态验收 + 自进化)",
+  "version": "4.0.0",
+  "logo": "assets/logo.png",
+  "description": "每次 Agent 完成实质性工作后自动触发：零噪音静默过滤纯问答，自动融合全局领域红线与项目私有规范（.apex-audit.md），启用独立红队视角持续迭代精修并强制客观工具链硬验证，自动归档审核台账（.apex-audit-log.md），直至全项达标输出完美验签后停止。",
+  "suggestedPrompts": [
+    "对当前工作成果执行一次 Apex v2.3 独立红队迭代审核并直接精修",
+    "按超越行业标准的要求全面审查并优化我刚刚完成的代码与文档",
+    "针对当前产出物执行客观工具验证并迭代至全项 95 分以上"
+  ]
+}
